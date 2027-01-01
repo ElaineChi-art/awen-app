@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="阿穩" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'" />
+    <title>阿穩</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="icon" href="./icon.png" />
+    <link rel="apple-touch-icon" href="./icon.png" />
+        <link rel="stylesheet" href="./app.css" />
+  </head>
+  <body>
+    <div id="main">
+      <header id="top">
+        <h1 id="title">阿穩</h1>
+        <span class="tag">模擬金</span>
+      </header>
+      <main id="view"></main>
+      <nav id="tabs" aria-label="主選單"></nav>
+    </div>
+    <div id="page" inert>
+      <header>
+        <button id="back" aria-label="返回">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+        </button>
+        <h1 id="pageTitle">返回</h1>
+      </header>
+      <div id="pageBody"></div>
+    </div>
+    <div id="toast" role="status"></div>
+    <div id="shade"><div id="sheet" role="dialog" aria-modal="true" aria-label="說明"></div></div>
+    <script src="./data.js"></script>
+    <script type="module" src="./cloud.js"></script>
+  </body>
+</html>
